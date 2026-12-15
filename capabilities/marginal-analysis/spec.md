@@ -32,7 +32,7 @@ The workbook's Optimize sheet reports all of this: the bed-cap flags, the bed sl
 
 Chart marginal cost against beds for each crop. If any curve dips before it climbs, find the bed where it happens and look at what changes in your labor calculation there. Did the physical returns change, or did the cost of the next hour of work change? What does your answer say about what a marginal cost curve measures?
 
-**Chart 1: Tomatoes: marginal cost per bed vs price** (line chart in the original; its data points are below, in \$ per bed)
+**Chart 1: Tomatoes: marginal cost per bed vs price** (data points are below, in \$ per bed)
 
 | Beds | MC, tomatoes alone | MC, others at optimum | Price |
 |---:|---:|---:|---:|
@@ -57,7 +57,7 @@ Chart marginal cost against beds for each crop. If any curve dips before it clim
 | 19 | \$26,071.76 | \$26,071.76 | \$8,800.00 |
 | 20 | \$29,546.49 | \$29,546.49 | \$8,800.00 |
 
-**Chart 2: Carrots: marginal cost per bed vs price** (line chart in the original; its data points are below, in \$ per bed)
+**Chart 2: Carrots: marginal cost per bed vs price** (data points are below, in \$ per bed)
 
 | Beds | MC, carrots alone | MC, others at optimum | Price |
 |---:|---:|---:|---:|
@@ -82,7 +82,7 @@ Chart marginal cost against beds for each crop. If any curve dips before it clim
 | 19 | \$1,637.62 | \$1,637.62 | \$2,094.00 |
 | 20 | \$1,688.37 | \$1,688.37 | \$2,094.00 |
 
-**Chart 3: Mesclun: marginal cost per bed vs price** (line chart in the original; its data points are below, in \$ per bed)
+**Chart 3: Mesclun: marginal cost per bed vs price** (data points are below, in \$ per bed)
 
 | Beds | MC, mesclun alone | MC, others at optimum | Price |
 |---:|---:|---:|---:|

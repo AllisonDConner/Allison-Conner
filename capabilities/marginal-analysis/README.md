@@ -1,0 +1,1 @@
+exercised in: Claude Opus 5.5 Medium
